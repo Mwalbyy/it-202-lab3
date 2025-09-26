@@ -1,0 +1,27 @@
+p {
+    margin: 0px;
+    padding: 0px;
+}
+.one {
+    padding: 20px;
+    border: 10px solid black;
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+}
+.two {
+    margin-left: 260px;
+    border-width: 10px 20px;
+    border-style: solid; 
+    border-color: gray;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+.thr {
+    margin-left: 500px;
+    width: 200px;
+    height: 200px;
+    border: 10px solid purple;
+    background-color: green;
+}
